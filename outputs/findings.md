@@ -28,6 +28,7 @@ Independent learning project on public data. Not prepared with or for Atul Ltd.
 
 ## What would change the answer
 
+- A gross rerun, scoring each impact before controls already in place, would match the basis most ESMA-reviewed issuers used.
 - Site coordinates and a hazard study could make climate adaptation (E1-1) material on outage risk, not only on weather-driven sales.
 - A biodiversity screening of sites and product ecotoxicity data could confirm or remove E4.
 - Supplier audit results by country would firm up S2, which rests on one potential impact.

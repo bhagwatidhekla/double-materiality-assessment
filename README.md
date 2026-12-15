@@ -56,6 +56,7 @@ In the workbook, blue cells are inputs. Change a score, a threshold or an assump
 
 ## Standards
 
+- ESMA, Fact-finding on materiality disclosures in sustainability statements (ESMA32-846262651-5288), October 2025: Benchmark for how the assessment is disclosed
 - ESRS 1 General requirements, chapter 3 Double materiality, as revised by Commission Delegated Regulation (EU) 2026/1563 (adopted 3 July 2026, OJ 21 September 2026, in force 10 November 2026, applies to financial years from 1 January 2027): Impact and financial materiality criteria, top-down conclusions, no netting, time horizons.
 - ESRS 2 General disclosures (revised 2026), IRO-1 and SBM-3 (paragraphs 27 to 31): What the process disclosure and the list of material IROs must say.
 - Commission Delegated Regulation (EU) 2023/2772 of 31 July 2023 (first set of ESRS): Topic and sub-topic list used as the long list (now non-binding).

@@ -20,11 +20,23 @@ Each impact is scored 1 to 5 on scale, scope and irremediable character (negativ
 | Actual positive | scale and scope average 3.0 or more |
 | Potential positive | as above, with likelihood 3 or more |
 
-No impact is netted against mitigation that is not yet in place.
+No impact is netted against mitigation that is not yet in place. Basis: severity reflects the impact as it stands today, after controls already in place (for example permitted effluent treatment) and before any planned action. Planned actions never lower a score.
+
+Each level of each criterion is defined, so two reviewers scoring the same impact land on the same number:
+
+| Score | Scale (how grave) | Scope (how widespread) | Irremediable character |
+|---|---|---|---|
+| 1 | Minimal: no lasting harm to people or nature | One site or a handful of people | Fixed within weeks at little cost |
+| 2 | Low: minor, short-lived harm | One site and its neighbours, or one supplier group | Fixed within a year at low cost |
+| 3 | Medium: noticeable harm to health, environment or livelihoods | Several sites, one region or a large customer group | Fixable with real effort and cost over years |
+| 4 | High: serious harm, at the level of a legal breach | All own sites or a large share of the value chain | Hard to remedy; only partly reversible |
+| 5 | Very high: loss of life or permanent damage to ecosystems | National or global; whole value chain | Cannot be remedied (death, permanent contamination) |
 
 ## 4. Financial materiality
 
 Each risk and opportunity is sized in Rs crore from a public base figure and one assumed factor (Fin_Drivers sheet, assumptions A3 to A14), then banded: under 10, 10 to 30, 30 to 100, 100 to 300, over 300 (assumption A15). Band 5 is material at any likelihood, band 4 with likelihood 2 or more, band 3 with likelihood 3 or more. Time horizons follow ESRS 1: short term is the reporting period, medium term up to five years, long term beyond five years.
+
+Against revenue from operations of Rs 5,563.57 crore, the band edges are 10 cr = 0.18%, 30 cr = 0.54%, 100 cr = 1.80%, 300 cr = 5.39% of revenue. Stating thresholds as a share of revenue follows the good practice ESMA saw in issuers' reports.
 
 ## 5. Roll-up
 
@@ -64,3 +76,16 @@ The matrix plots the highest impact score (severity) and highest financial score
 ## 10. Checks
 
 The Excel model recomputes every severity, band, flag and roll-up with live formulas. The Checks sheet compares 255 values with `dma.py`; all pass.
+
+## 11. How it compares with real DMA disclosures
+
+ESMA reviewed the materiality disclosures in the first ESRS sustainability statements (fact-finding report, October 2025). This assessment was checked against what it found:
+
+| ESMA finding on first ESRS reports | This assessment |
+|---|---|
+| About 20% of issuers gave no thresholds | Impact and financial thresholds stated, with financial bands also as a share of revenue |
+| Scoring often copied EFRAG IG 1 with no entity-specific meaning | Every 1 to 5 level of scale, scope and irremediability is defined for a chemicals business |
+| For 27.5% of issuers the basis was unclear or net, not gross | Basis stated: net of controls already in place, before planned actions. ESMA favours gross, so a gross rerun is listed as a next step |
+| Some IROs lacked their place in the value chain | Every IRO carries its value chain location and time horizon (`data/iro_register.csv`) |
+| 22% did not describe how financial risks were judged material | Each risk is sized in Rs crore from a public figure and one stated assumption |
+| Stakeholder input often unclear | Not yet done: this is a desk assessment. The ESRS 2 draft marks IRO-1 (e) as a gap with the requests that would close it |
