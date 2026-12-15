@@ -1,0 +1,9 @@
+brsr_no,brsr_issue,brsr_type,esrs_sub_id,esrs_topic,mapping_note,brsr_page
+1,Climate change,Risk,E1-2,E1,Direct match,121
+2,Water management,Opportunity,E3-1,E3,Direct match,121
+3,Pollutants and waste management,Risk and opportunity,E2-1;E5-2,E2;E5,Covers air pollution and waste,122
+4,Customer relations,Opportunity,,None,Business matter with no ESRS sustainability topic,122
+5,Occupational health and safety,Risk,S1-1,S1,Direct match,122
+6,Employee development,Opportunity,S1-4,S1,Sub-topic of own workforce,123
+7,Innovation and technology,Opportunity,,None,Enabler; closest ESRS link is the E1 opportunity,123
+8,Logistics and sustainable sourcing,Opportunity,S2-1;E1-2,S2;E1,Supplier ESG checks and transport emissions,123

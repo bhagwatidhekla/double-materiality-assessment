@@ -1,0 +1,27 @@
+sub_id,esrs,topic,sub_topic,top_down,top_down_reason,evidence
+E1-1,E1,Climate change,Climate change adaptation,Assess at IRO level,Weather already moves crop protection sales; site hazard exposure is not public,MD&A p91-92
+E1-2,E1,Climate change,Climate change mitigation,Evidently material,"Coal-heavy energy mix, 608,550 tCO2e Scope 1+2 and 1.91 MtCO2e Scope 3; Atul calls climate a principal risk",BRSR p121 p140 p142
+E1-3,E1,Climate change,Energy,Assess at IRO level,"6.94 million GJ, of which 3.1% renewable",BRSR p138
+E2-1,E2,Pollution,Pollution of air,Assess at IRO level,"NOx 69.08 t, SOx 51.96 t, PM 11.45 t from own sites",BRSR p139
+E2-2,E2,Pollution,Pollution of water,Assess at IRO level,"3.39 million kL of treated effluent discharged to sea; dyes need heavy effluent treatment",BRSR p139; MD&A p95
+E2-3,E2,Pollution,Pollution of soil,Assess at IRO level,"15,045 t of waste landfilled, mostly hazardous",BRSR p141
+E2-4,E2,Pollution,Substances of concern,Evidently material,"Makes crop protection actives (2,4-D, indoxacarb, sulfonylureas) and other hazardous chemicals",MD&A p91
+E2-5,E2,Pollution,Microplastics,Evidently not material,No primary microplastics in the product list; polymers are resins and adhesives,MD&A p95-96
+E3-1,E3,Water and marine resources,Water,Assess at IRO level,"4.16 million kL withdrawn; BRSR states no withdrawal in water-stressed areas",BRSR p138-139 p142
+E3-2,E3,Water and marine resources,Marine resources,Evidently not material,No marine resource use; sea is a discharge point and is covered under E2,BRSR p139
+E4-1,E4,Biodiversity and ecosystems,Impact drivers and ecosystems,Assess at IRO level,No sites in or near ecologically sensitive areas; crop protection products act on ecosystems downstream,BRSR p141; MD&A p91
+E5-1,E5,Resource use and circular economy,Resource inflows,Evidently not material,Petrochemical-based inputs with no scarce or contested material named in public sources,MD&A p91-96
+E5-2,E5,Resource use and circular economy,Waste,Assess at IRO level,"144,491 t of waste, 90,005 t of it hazardous",BRSR p141
+S1-1,S1,Own workforce,Health and safety,Evidently material,"Hazardous processes; one fatality in FY2024-25; 11 recordable injuries in FY2025-26",BRSR p122 p133
+S1-2,S1,Own workforce,Working conditions (contract workers),Assess at IRO level,"2,968 of 4,409 workers are not permanent",BRSR p119
+S1-3,S1,Own workforce,Equal treatment and opportunities,Assess at IRO level,"Women are 5.92% of wages and 199 of 1,914 managers",BRSR p119 p136
+S1-4,S1,Own workforce,Training and skills development,Assess at IRO level,Atul lists employee development as material,BRSR p123
+S2-1,S2,Workers in the value chain,Working conditions and safety of value chain workers,Assess at IRO level,"Chemical suppliers and hazardous goods transport; 93% of partners by value assessed",BRSR p134 p137
+S3-1,S3,Affected communities,Communities near sites,Assess at IRO level,Large chemical sites next to a township and industrial towns,BRSR p118 p145-147
+S3-2,S3,Affected communities,Rights of indigenous peoples,Assess at IRO level,Public sources say nothing either way,None found
+S4-1,S4,Consumers and end-users,Personal safety of end-users,Evidently material,59 retail crop protection brands sold to farmers,MD&A p92
+S4-2,S4,Consumers and end-users,Information-related impacts,Assess at IRO level,"417 consumer complaints, 31 pending; no recalls",BRSR p147-148
+G1-1,G1,Business conduct,Corruption and bribery,Assess at IRO level,No cases or fines reported,BRSR p126-127
+G1-2,G1,Business conduct,Supplier relationships and payment practices,Assess at IRO level,"Days payable rose from 54 to 68; MSE payables Rs 79.38 cr",BRSR p127; financial statements p178
+G1-3,G1,Business conduct,Political engagement and lobbying,Evidently not material,Ten trade association memberships; no public policy advocacy reported,BRSR p144
+G1-4,G1,Business conduct,"Corporate culture, whistleblowing and animal welfare",Assess at IRO level,Code of conduct in place; product registration may need toxicology studies,BRSR p127

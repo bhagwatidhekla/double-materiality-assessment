@@ -1,0 +1,17 @@
+id,assumption,value,unit,basis
+A1,Severity is the simple average of its criteria,mean,,"JUDGEMENT. ESRS 1 names scale, scope and irremediable character but sets no formula. An average keeps each criterion visible. Positive impacts use scale and scope only, as ESRS 1 says."
+A2,"Scales run 1 (low) to 5 (very high); likelihood 1 = under 10%, 2 = 10-33%, 3 = 33-66%, 4 = 66-90%, 5 = over 90%",1 to 5,,JUDGEMENT. Five-point scales are common in EFRAG IG 1 examples.
+A3,Illustrative carbon price on Scope 1,1000,Rs per tCO2e,ASSUMPTION. India CCTS trading has not set a market price. Used only to size the risk.
+A4,Weather-driven fall in retail crop protection sales in a bad season,20,%,ASSUMPTION. Atul says unpredictable weather cut crop protection sales (MD&A p91) but gives no figure.
+A5,Site outage from a physical hazard,2,weeks at one of three main sites,ASSUMPTION. Sites named in the BRSR are Atul and Ankleshwar (Gujarat) and Tarapur (Maharashtra).
+A6,Life Science Chemicals revenue at risk from product bans over the medium term,10,%,ASSUMPTION.
+A7,Water supply cut,1,week across operations,ASSUMPTION.
+A8,Regulator closure of a dyes plant,1,month of Colors sales,ASSUMPTION.
+A9,Cost of losing key technical staff,15,Rs cr,ASSUMPTION.
+A10,Outage after a major process safety incident,3,months at one of three main sites,ASSUMPTION.
+A11,Export sales at risk from customer climate requirements,10,%,ASSUMPTION.
+A12,Medium-term growth in Performance Materials from wind and lightweighting,15,%,ASSUMPTION.
+A13,Annual savings from waste valorisation,15,Rs cr,ASSUMPTION.
+A14,Annual sales from bio-stimulants and biologicals,20,Rs cr,ASSUMPTION.
+A15,"Financial magnitude bands, Rs cr: 1 under 10; 2 10-30; 3 30-100; 4 100-300; 5 over 300",10/30/100/300,Rs cr,"JUDGEMENT. Band 3 starts at about 0.5% of revenue from operations (Rs 5,563.57 cr) and band 5 at about 5.4%."
+A16,Revenue from operations FY2025-26 used for scaling,5563.57,Rs cr,Standalone statement of profit and loss p179

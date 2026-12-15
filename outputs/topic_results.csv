@@ -1,0 +1,11 @@
+esrs,sub_topics,material_sub_topics,impact_material,fin_material,impact_score,fin_score,topic,material,result
+E1,3,3,True,True,4.67,3.5,Climate change,True,Both
+E2,5,2,True,True,4.0,3.0,Pollution,True,Both
+E3,2,0,False,False,2.33,2.5,Water and marine resources,False,Not material
+E4,1,1,True,False,3.67,2.5,Biodiversity and ecosystems,True,Impact only
+E5,2,1,True,False,3.0,2.75,Resource use and circular economy,True,Impact only
+S1,4,2,True,True,4.67,3.5,Own workforce,True,Both
+S2,1,1,True,False,3.33,0.0,Workers in the value chain,True,Impact only
+S3,2,1,True,False,4.33,0.0,Affected communities,True,Impact only
+S4,2,1,True,False,4.0,0.0,Consumers and end-users,True,Impact only
+G1,4,0,False,False,2.75,0.0,Business conduct,False,Not material

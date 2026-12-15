@@ -1,0 +1,33 @@
+item,value,unit,source
+company,Atul Ltd,,BRSR FY2025-26 p118
+reporting_year,FY2025-26,,BRSR FY2025-26 p118
+revenue_from_operations,5563.57,Rs cr,Standalone statement of profit and loss p179
+life_science_chemicals_revenue,1805,Rs cr,MD&A p91
+performance_other_chemicals_revenue,4388,Rs cr,MD&A p93
+exports_share_of_turnover,42,%,BRSR p119
+customers,4000,approx,BRSR p119
+industries_served,32,approx,BRSR p119
+scope1,405558,tCO2e,BRSR p140
+scope2,202993,tCO2e,BRSR p140
+scope3,1911879,tCO2e,BRSR p142
+energy_total,6942624,GJ,BRSR p138
+energy_renewable,215752,GJ,BRSR p138
+water_withdrawal,4160688,kL,BRSR p139
+water_consumption,771537,kL,BRSR p139
+water_discharge_sea,3389151,kL,BRSR p139
+waste_total,144490.51,t,BRSR p141
+waste_hazardous_other,90004.53,t,BRSR p141
+waste_landfilled,15044.55,t,BRSR p141
+nox,69.08,t,BRSR p139
+sox,51.96,t,BRSR p139
+pm,11.45,t,BRSR p139
+permanent_managers,1893,people,BRSR p119
+other_managers,21,people,BRSR p119
+permanent_workers,1441,people,BRSR p119
+other_workers,2968,people,BRSR p119
+women_total,358,people,BRSR p119 (195 + 4 + 0 + 159)
+recordable_injuries,11,number,BRSR p133 (5 employees + 6 workers)
+fatalities_fy2024_25,1,number,BRSR p133
+value_chain_partners_assessed,93,% by value,BRSR p134 p137 p143
+consumer_complaints,417,number,BRSR p147
+days_payable,68,days,BRSR p127
